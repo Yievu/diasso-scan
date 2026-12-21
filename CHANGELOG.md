@@ -2,6 +2,10 @@
 
 All notable changes to Diasso Scan, called ai-inventory before v0.4.0. Versions follow [semantic versioning](https://semver.org).
 
+## Unreleased
+
+- Report direct SDK dependencies from .csproj, mix.exs, Package.swift and pubspec.yaml as mentions.
+
 ## v0.5.0 (2026-12-21)
 
 Your coding agent can run the scan now. Ask Claude Code, Cursor or VS Code which AI vendors a repo sends data to. It calls the scanner and answers with the vendors and the lines behind them, so it doesn't have to grep for SDK names and guess.
